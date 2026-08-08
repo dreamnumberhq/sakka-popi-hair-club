@@ -958,6 +958,12 @@
       hamburgerBtn.setAttribute('aria-expanded', 'false');
     });
   });
+
+  const langToggle = document.getElementById('langToggle');
+  langToggle.addEventListener('click', () => {
+    const isGreek = document.body.classList.toggle('show-el');
+    langToggle.textContent = isGreek ? 'EN' : 'ΕΛ';
+  });
 </script>
 
 </body>
